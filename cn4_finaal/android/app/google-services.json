@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949207520692",
+    "project_id": "data-cn4",
+    "storage_bucket": "data-cn4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949207520692:android:7d09dab5d674a22203cee1",
+        "android_client_info": {
+          "package_name": "com.example.cn4_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZj7Ht0-BlBRGbkuKGz6T2jBj3qowJwL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
